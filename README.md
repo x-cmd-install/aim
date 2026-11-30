@@ -37,22 +37,22 @@ Total: **3,122** lines of code across **29** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 193 · **Forks**: 6 · **Open issues**: 56 · **Contributors**: 2
+- **Stars**: 193 · **Forks**: 6 · **Open issues**: 57 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 240 · **Open PRs**: 10 · **Closed issues**: 25 · **Open issues**: 31 · **Commits**: 1575
+- **Releases**: 35 · **Merged PRs**: 240 · **Open PRs**: 10 · **Closed issues**: 25 · **Open issues**: 32 · **Commits**: 1575
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 3 | 0 |
-| last60d | 2026-09-30 | 0 | 0 | 0 | 0 | 6 | 0 |
-| 90d | 2026-08-31 | 0 | 0 | 1 | 0 | 6 | 0 |
-| last180d | 2026-06-02 | 1 | 1 | 3 | 0 | 11 | 3 |
-| 360d | 2025-12-04 | 3 | 4 | 9 | 0 | 16 | 32 |
-| last720d | 2024-12-09 | 4 | 8 | 9 | 2 | 20 | 141 |
+| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 4 | 0 |
+| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 7 | 0 |
+| 90d | 2026-09-01 | 0 | 0 | 1 | 0 | 7 | 0 |
+| last180d | 2026-06-03 | 1 | 1 | 3 | 0 | 12 | 3 |
+| 360d | 2025-12-05 | 3 | 4 | 9 | 0 | 17 | 32 |
+| last720d | 2024-12-10 | 4 | 8 | 9 | 2 | 21 | 141 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for aim lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T09:07:12Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T11:13:52Z._
