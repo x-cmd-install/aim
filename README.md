@@ -47,12 +47,12 @@ Total: **3,122** lines of code across **29** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-27 | 0 | 0 | 0 | 0 | 4 | 0 |
-| 90d | 2026-09-27 | 0 | 0 | 0 | 0 | 7 | 0 |
-| last180d | 2026-06-29 | 1 | 1 | 2 | 0 | 10 | 3 |
-| 360d | 2025-12-31 | 3 | 3 | 9 | 0 | 16 | 32 |
-| last720d | 2025-01-05 | 4 | 8 | 9 | 2 | 21 | 136 |
+| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-28 | 0 | 0 | 0 | 0 | 4 | 0 |
+| 90d | 2026-09-28 | 0 | 0 | 0 | 0 | 7 | 0 |
+| last180d | 2026-06-30 | 1 | 1 | 2 | 0 | 10 | 3 |
+| 360d | 2026-01-01 | 3 | 3 | 9 | 0 | 16 | 32 |
+| last720d | 2025-01-06 | 4 | 8 | 9 | 2 | 21 | 136 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for aim lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:56:23Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:39:57Z._
